@@ -6,8 +6,8 @@ const pixel = Press_Start_2P({ weight: "400", subsets: ["latin"], variable: "--f
 const body = Nunito({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Lazy MC | Minecraft Economy Server",
-  description: "A Java + Bedrock Minecraft economy server. Earn, trade and build your fortune on Lazy MC.",
+  title: "Lazy MC | Minecraft Economy Survival Server",
+  description: "A Java + Bedrock Minecraft Economy Survival server. Earn money, grow your wealth and play together on any platform.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
