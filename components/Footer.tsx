@@ -1,4 +1,5 @@
 import { NAV_LINKS, SITE } from "@/lib/config";
+import CopyrightYear from "@/components/CopyrightYear";
 
 export default function Footer() {
   return (
@@ -11,11 +12,12 @@ export default function Footer() {
             {NAV_LINKS.map((l) => (
               <li key={l.label}><a href={l.href} className="text-sm hover:text-[#9be36b]">{l.label}</a></li>
             ))}
+            <li><a href="/credits" className="text-sm hover:text-[#9be36b]">Credits</a></li>
             <li><a href={SITE.discordUrl} target="_blank" rel="noopener noreferrer" className="text-sm hover:text-[#9be36b]">Discord server</a></li>
           </ul>
         </nav>
         <p className="text-center text-xs text-white/70">
-          © {new Date().getFullYear()} {SITE.name}. Not affiliated with Mojang or Microsoft.
+          © <CopyrightYear /> {SITE.name}. Not affiliated with Mojang or Microsoft.
         </p>
       </div>
     </footer>

@@ -20,7 +20,7 @@ export default function FeatureCard({ icon: Icon, title, text, image }: Props) {
           <Icon size={22} aria-hidden />
         </span>
       </div>
-      <div className="p-6">
+      <div className="p-6 text-center md:text-left">
         <h3 className="font-pixel text-sm text-[var(--forest)]">{title}</h3>
         <p className="mt-3 leading-relaxed">{text}</p>
       </div>

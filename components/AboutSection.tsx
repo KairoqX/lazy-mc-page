@@ -4,11 +4,11 @@ import { IMAGES } from "@/lib/images";
 export default function AboutSection() {
   return (
     <section id="about" className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-24 md:grid-cols-2">
-      <div>
-        <h2 className="font-pixel text-2xl leading-snug text-[var(--forest)] sm:text-3xl">A WORLD OF POSSIBILITIES</h2>
-        <p className="mt-6 max-w-md text-lg leading-relaxed">
-          Lazy MC is a place to build, explore, survive and create memories with friends. Gather resources,
-          establish your home and make your own story.
+      <div className="text-center md:text-left">
+        <h2 className="font-pixel text-2xl leading-snug text-[var(--forest)] sm:text-3xl">A WORLD OF OPPORTUNITY</h2>
+        <p className="mx-auto mt-6 max-w-md text-lg leading-relaxed md:mx-0">
+          Lazy MC is a Java + Bedrock economy server. Earn money, trade with other players, start your own
+          business and climb the ranks, together with friends on any platform.
         </p>
       </div>
       <div className="mc-panel overflow-hidden p-0">

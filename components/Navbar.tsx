@@ -22,7 +22,7 @@ export default function Navbar() {
             <a href={SITE.discordUrl} target="_blank" rel="noopener noreferrer" className="font-pixel text-[11px] hover:text-[#9be36b] transition-colors">Discord</a>
           </li>
           <li>
-            <a href="#home" className="mc-btn mc-green !py-3 !px-4 !text-[11px]"><Play size={14} aria-hidden />PLAY NOW</a>
+            <a href="#server-ip" className="mc-btn mc-green !py-3 !px-4 !text-[11px]"><Play size={14} aria-hidden />PLAY NOW</a>
           </li>
         </ul>
         <button
@@ -54,7 +54,7 @@ export default function Navbar() {
               <a href={SITE.discordUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className="block px-6 py-4 font-pixel text-xs">Discord</a>
             </li>
             <li className="p-4">
-              <a href="#home" onClick={() => setOpen(false)} className="mc-btn mc-green w-full">PLAY NOW</a>
+              <a href="#server-ip" onClick={() => setOpen(false)} className="mc-btn mc-green w-full">PLAY NOW</a>
             </li>
           </motion.ul>
         )}
