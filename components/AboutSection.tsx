@@ -20,7 +20,7 @@ export default function AboutSection() {
             src={IMAGES.about.src}
             alt={IMAGES.about.alt}
             fill
-            sizes="(min-width: 1152px) 560px, (min-width: 768px) 45vw, 100vw"
+            sizes="(min-width: 1200px) 560px, (min-width: 800px) 45vw, 100vw"
             className="object-cover"
             // The source file has a solid black strip down its right edge (about 15% of the width).
             // Zooming from the left edge crops it out without touching the original image.
