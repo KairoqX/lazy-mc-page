@@ -1,9 +1,9 @@
 // Central, editable site configuration.
 export const SITE = {
-  name: "Lazy MC",
-  javaIp: "lazymc.skilloraclouds.site:25608",
-  bedrockIp: "lazymc.skilloraclouds.site",
-  bedrockPort: "25649",
+  name: "LazyMC",
+  javaIp: "play.lazymc.xyz",
+  bedrockIp: "play.lazymc.xyz",
+  bedrockPort: "25641",
   // Official Lazy MC Discord invite. Used by every Discord link on the site.
   discordUrl: "https://discord.gg/dxqdxG9Xq",
   gameMode: "Economy Survival",
